@@ -1,0 +1,16 @@
+{
+  "name": "betfair-alert-app",
+  "version": "1.0.0",
+  "description": "Base Node.js application for Betfair alerts.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scrape": "node src/scrapeOdds.js",
+    "listen": "node src/liveMarketListener.js"
+  },
+  "dependencies": {
+    "playwright": "^1.37.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
